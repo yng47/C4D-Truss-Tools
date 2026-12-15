@@ -1,12 +1,11 @@
-﻿<p align="left">
-  <img src="docs/images/hero.png" width="100%" alt="C4D Truss Tools">
-</p>
-
+﻿
 # C4D Truss Tools
 
-A collection of procedural truss generators for Cinema 4D.
+A collection of procedural truss generators for Cinema 4D, built using native Cinema 4D objects.
 
-Three customizable Capsule assets for creating truss structures using native Cinema 4D objects.
+<p align="left">
+  <img src="docs/images/hero.png" width="100%" alt="C4D Truss Tools">
+</p>
 
 ## Included Assets
 
@@ -14,31 +13,43 @@ Three customizable Capsule assets for creating truss structures using native Cin
 
 Generate circular truss structures with adjustable dimensions and construction parameters.
 
-<img src="docs/images/circular-truss.gif" width="800" alt="Circular Truss demonstration">
+<p align="left">
+  <img src="docs/images/circular-truss.gif" width="800" alt="Circular Truss demonstration">
+</p>
 
-[Download Circular Truss](assets/Circle_Truss.zip)
+**[Download Circular Truss](assets/Circle_Truss.zip)**
+
+---
 
 ### Rectangular Truss
 
 Create rectangular truss structures with configurable rails and web elements.
 
-<img src="docs/images/rectangular-truss.gif" width="800" alt="Rectangular Truss demonstration">
+<p align="left">
+  <img src="docs/images/rectangular-truss.gif" width="800" alt="Rectangular Truss demonstration">
+</p>
 
-[Download Rectangular Truss](assets/Rectangle_Truss.zip)
+**[Download Rectangular Truss](assets/Rectangle_Truss.zip)**
+
+---
 
 ### Linear Truss
 
 Generate straight truss structures with adjustable length and construction parameters.
 
-<img src="docs/images/linear-truss.gif" width="800" alt="Linear Truss demonstration">
+<p align="left">
+  <img src="docs/images/linear-truss.gif" width="800" alt="Linear Truss demonstration">
+</p>
 
-[Download Linear Truss](assets/Line_Truss.zip)
+**[Download Linear Truss](assets/Line_Truss.zip)**
+
+---
 
 ## Features
 
 - Three procedural truss generators.
 - Adjustable construction parameters.
-- Built using native Cinema 4D objects, including cylinders.
+- Built using native Cinema 4D objects.
 - Custom Object Manager icons.
 - Editable underlying object structure.
 - Compatible with Cinema 4D Current State to Object workflow.
@@ -48,8 +59,6 @@ Generate straight truss structures with adjustable length and construction param
 The generators use procedural Capsules while allowing conversion into native Cinema 4D objects.
 
 Using **Current State to Object** converts the generated truss into its underlying object hierarchy, making individual structural components available for further editing.
-
-This allows you to use procedural controls during construction and retain direct access to the generated geometry when needed.
 
 ## Installation
 
