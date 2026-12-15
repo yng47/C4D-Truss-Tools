@@ -68,7 +68,3 @@ Using **Current State to Object** converts the generated truss into its underlyi
 4. Select the downloaded ZIP.
 5. Choose your destination Asset Database.
 6. Drag the imported asset into your scene.
-
-## License
-
-License and redistribution terms to be specified.
